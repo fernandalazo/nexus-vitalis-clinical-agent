@@ -1,0 +1,12 @@
+fhir.resources
+langgraph
+langchain-google-genai
+langchain-community
+langchain-core
+faiss-cpu
+sentence-transformers
+psutil
+pandas
+plotly
+streamlit
+ipywidgets
